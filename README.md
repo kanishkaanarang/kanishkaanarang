@@ -8,7 +8,7 @@ I'm pursuing a B.Tech in Computer Science (AI & ML) at **Maharaja Agrasen Instit
 
 I enjoy working across the engineering lifecycle — understanding a problem, designing a solution, building it, and turning it into something people can use.
 
-[Email](mailto:kanishkaanarang@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kanishkaa-narang/) · [Portfolio](https://studio-neeti-platform.vercel.app/) · [GitHub](https://github.com/kanishkaanarang)
+[Email](mailto:kanishkaanarang@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kanishkaa-narang/) · [Portfolio](https://kanishka-five.vercel.app/) · [GitHub](https://github.com/kanishkaanarang)
 
 ---
 
@@ -70,6 +70,9 @@ A text classification project exploring the identification of potentially mislea
 - Text preprocessing and feature extraction.
 - TF-IDF-based representation.
 - Machine learning classification and evaluation.
+
+[Live Website](https://huggingface.co/spaces/kanishkaanarang/fake-news-detection-app)
+
 
 ---
 
