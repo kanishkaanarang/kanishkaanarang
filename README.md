@@ -1,72 +1,202 @@
-<div align="center">
+# Kanishka Narang
 
-![Kanishka Narang](assets/banner.svg)
+### Applied AI Engineer · Product Builder · Forward Deployed Engineering Enthusiast
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=3000&pause=1000&color=FACC15&center=true&vCenter=true&width=800&lines=ML+Researcher+%7C+Earth+Observation+%26+Geospatial+ML;Deep+Learning+%7C+Ocean+%26+Climate+Modelling;ML+Systems+%26+Deployment+%7C+FastAPI+%2B+Streamlit)](https://git.io/typing-svg)
+**I like understanding difficult problems, engineering intelligent systems, and turning ideas into software that people can actually use.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=38bdf8)](https://linkedin.com/in/kanishkaa-narang) [![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=facc15)](mailto:kanishkaanarang@gmail.com) [![LeetCode](https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=facc15)](https://leetcode.com/u/kanishkaa_narang) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-0d1117?style=for-the-badge&logo=huggingface&logoColor=facc15)](https://huggingface.co/kanishkaanarang)
+I'm a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning at Maharaja Agrasen Institute of Technology (MAIT), New Delhi.
 
-</div>
+My interests sit at the intersection of **Applied AI, Machine Learning, Product Engineering, and real-world problem solving**. I enjoy working across the development process — understanding requirements, exploring technical approaches, building systems, integrating APIs, and improving the final product.
 
-![About Me](assets/header_about.svg)
+I care about more than getting a model to work in a notebook. I want to understand how it becomes a reliable, useful application.
 
-| 🔭 Currently working on **OceanEmbed**: ocean-ML research toward a paper submission and on **AI-powered applications** for real-world use.<br>🤝 Looking to collaborate on **Earth Observation ML, Climate/Ocean Modelling** and **open-source ML tooling**.<br>📚 Currently learning **ML systems & deployment, LLM agents (LangChain), DSA in depth**.<br>💬 Ask me about **Python, PyTorch, Geospatial ML, Explainable AI (SHAP)** and **Hackathons**.<br>🎓 B.Tech CSE (AI/ML) at **MAIT, New Delhi** · CGPA **9.50 / 10**.<br>✨ Fun fact: *I like taking a model from a notebook to a working, tested product.* |
-| :--- |
+\<p align="left">   \<a href="mailto\:kanishkaanarang\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20me-343B35?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20me-343B35?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>   \<a href="[https://www.linkedin.com/in/kanishkaa-narang/](https://www.linkedin.com/in/kanishkaa-narang/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/kanishkaanarang](https://github.com/kanishkaanarang)">     \<img src="[https://img.shields.io/badge/GitHub-Explore%20my%20work-24292F?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20my%20work-24292F?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://studio-neeti-platform.vercel.app/](https://studio-neeti-platform.vercel.app/)">     \<img src="[https://img.shields.io/badge/Studio%20Neeti-Live%20Project-8A7968?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Studio%20Neeti-Live%20Project-8A7968?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Studio Neeti"/>   \</a> \</p>
 
-![Research & Featured Work](assets/header_featured.svg)
+---
 
-[![OceanEmbed](assets/card_oceanembed.svg)](https://github.com/kanishkaanarang/oceanembed)
+## What I Work On
 
-[![ISRO NRSC](assets/card_isro.svg)](https://github.com/kanishkaanarang)
+| Area                    | Focus                                                                                 |
+| ----------------------- | ------------------------------------------------------------------------------------- |
+| **Applied AI & ML**     | Building and evaluating machine learning and deep learning applications               |
+| **Computer Vision**     | Image processing, OCR, visual intelligence and geospatial applications                |
+| **LLM Engineering**     | LLM integrations, retrieval workflows, intelligent applications and API orchestration |
+| **Backend Engineering** | Python, FastAPI, REST APIs, databases and system integration                          |
+| **Product Engineering** | Translating user and business requirements into usable software                       |
+| **Data & Analytics**    | Data processing, model experimentation, analysis and visualization                    |
 
-[![Fake News Detection](assets/card_fakenews.svg)](https://huggingface.co/spaces/kanishkaanarang/fake-news-detection-app)
+## Selected Projects
 
-[![Handwritten OCR](assets/card_ocr.svg)](https://github.com/kanishkaanarang)
+I prefer building projects around actual problems rather than collecting technology demos. Here are some of the projects I've worked on.
 
-![Experience & Recognition](assets/header_experience.svg)
+### 01. OceanEmbed
 
-| Role | Organisation | When |
-| :--- | :--- | :--- |
-| 🛰️ Research Intern, Machine Learning | ISRO, NRSC | Jul–Sep 2026 |
-| 📊 Product Management Intern | Drishti Global | Jun–Jul 2026 |
-| 💻 Frontend Developer Intern | Tendr | Aug–Oct 2025 |
+**Geospatial AI · Deep Learning · PyTorch**
 
-🏆 **Winner**, Research Quest (Research Nexus MAIT) · 🥈 **Runner-Up**, Pitch-a-Thon (DTU) · ⭐ **Special Mention**, 0 to 1 Hackathon (IIIT Delhi)
+An applied deep learning project exploring the relationship between satellite imagery and oceanographic float data.
 
-![Technical Skills & Stack](assets/header_stack.svg)
+- Working with satellite imagery and multidimensional oceanographic datasets.
+- Developing preprocessing pipelines for spatial data.
+- Building encoder-decoder architectures using PyTorch.
+- Exploring how different data modalities can be represented and compared.
+- Working through data masking, tensor dimensions, model training and validation challenges.
 
-### Languages
-![Python](https://img.shields.io/badge/-Python-0d1117?style=for-the-badge&logo=python&logoColor=facc15) ![C++](https://img.shields.io/badge/-C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=38bdf8)
+**Technologies:** Python, PyTorch, NumPy, satellite imagery, geospatial data.
 
-### ML, Deep Learning & Vision
-![PyTorch](https://img.shields.io/badge/-PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=facc15) ![Keras](https://img.shields.io/badge/-Keras-0d1117?style=for-the-badge&logo=keras&logoColor=38bdf8) ![Scikit-Learn](https://img.shields.io/badge/-Scikit--Learn-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=facc15) ![XGBoost](https://img.shields.io/badge/-XGBoost-0d1117?style=for-the-badge&logo=xgboost&logoColor=38bdf8) ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-0d1117?style=for-the-badge&logo=huggingface&logoColor=facc15) ![OpenCV](https://img.shields.io/badge/-OpenCV-0d1117?style=for-the-badge&logo=opencv&logoColor=38bdf8) ![SHAP](https://img.shields.io/badge/-SHAP%20%7C%20LIME-0d1117?style=for-the-badge&logoColor=facc15)
+[Explore the repository](https://github.com/kanishkaanarang/oceanembed)
 
-### Geospatial & Data
-![Google Earth Engine](https://img.shields.io/badge/-Earth%20Engine-0d1117?style=for-the-badge&logo=googleearth&logoColor=facc15) ![xarray](https://img.shields.io/badge/-xarray-0d1117?style=for-the-badge&logoColor=38bdf8) ![Dask](https://img.shields.io/badge/-Dask-0d1117?style=for-the-badge&logo=dask&logoColor=facc15) ![Pandas](https://img.shields.io/badge/-Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=38bdf8) ![NumPy](https://img.shields.io/badge/-NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=facc15) ![Copernicus](https://img.shields.io/badge/-Copernicus%20Marine%20API-0d1117?style=for-the-badge&logoColor=38bdf8)
+### 02. CivicIQ
 
-### Deployment & Tools
-![FastAPI](https://img.shields.io/badge/-FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=facc15) ![Streamlit](https://img.shields.io/badge/-Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=38bdf8) ![Git](https://img.shields.io/badge/-Git-0d1117?style=for-the-badge&logo=git&logoColor=facc15) ![GitHub](https://img.shields.io/badge/-GitHub-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8)
+**Applied AI · Decision Intelligence · Full-Stack Engineering**
 
-![Performance & GitHub Stats](assets/header_stats.svg)
+An AI-powered decision intelligence platform designed to help analyze local civic problems and support informed decision-making.
 
-<div align="center">
+- Exploring real-world civic issues through structured information and external data.
+- Integrating Google's Gemini API for AI-assisted analysis.
+- Developing backend services using FastAPI.
+- Building the frontend using React and Vite.
+- Working with Appwrite, Supabase and external news data.
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=kanishkaanarang&card_width=360&bg_color=0d1117&border_color=30363d&border_radius=10&title_color=38bdf8&text_color=ffffff&icon_color=facc15&include_all_commits=true&count_private=true&hide_rank=true)](https://github.com/kanishkaanarang) [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=kanishkaanarang&layout=compact&langs_count=8&card_width=360&bg_color=0d1117&border_color=30363d&border_radius=10&title_color=38bdf8&text_color=ffffff)](https://github.com/kanishkaanarang)
+**Technologies:** Python, FastAPI, React, Vite, Gemini API, Appwrite, Supabase.
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=kanishkaanarang&background=0d1117&border=30363d&stroke=30363d&border_radius=10&ring=facc15&fire=facc15&currStreakNum=38bdf8&currStreakLabel=facc15&sideNums=ffffff&sideLabels=cbd5e1&dates=38bdf8)](https://github.com/kanishkaanarang)
+### 03. Studio Neeti
 
-</div>
+**Product Engineering · Full-Stack Development**
 
-![Contribution Timeline & Activity](assets/header_activity.svg)
+A digital platform developed for a photography business, with an emphasis on presenting visual work through a polished web experience.
 
-<div align="center">
+- Developing a business-oriented website.
+- Designing the user experience around photography and visual storytelling.
+- Building responsive frontend experiences.
+- Working toward a deployable digital presence for a real business.
 
-[![Contribution Graph](https://activity-graph.vercel.app/graph?username=kanishkaanarang&theme=react&hide_border=true&radius=12&height=260&bg_color=0d1117&color=38bdf8&line=38bdf8&point=facc15)](https://github.com/kanishkaanarang)
+**Technologies:** React, JavaScript, web development and deployment.
 
-![snake animation](https://raw.githubusercontent.com/kanishkaanarang/kanishkaanarang/output/github-contribution-grid-snake-dark.svg)
+[Explore the live website](https://studio-neeti-platform.vercel.app/)
 
-*"Make it work, make it right, make it reproducible."*
+### 04. VaidSeva
 
-[![Profile Views](https://hits.sh/github.com/kanishkaanarang.svg?style=flat&label=PROFILE%20VIEWS&color=38bdf8&labelColor=1f2335)](https://github.com/kanishkaanarang)
+**HealthTech · Application Development**
 
-</div>
+A healthcare-focused kiosk application exploring how software can make healthcare services more accessible and easier to navigate.
+
+Focus areas include application workflows, usability and technology-driven service delivery.
+
+### 05. Fake News Detection
+
+**Natural Language Processing · Machine Learning**
+
+An NLP-based classification project exploring the detection of potentially misleading information in textual content.
+
+- Text preprocessing and feature extraction.
+- TF-IDF-based text representation.
+- Machine learning classification.
+- Model evaluation and experimentation.
+
+**Technologies:** Python, NLP, Scikit-learn, Pandas, NumPy.
+
+---
+
+## Experience
+
+| Role                             | Organization                                 | Period       |
+| -------------------------------- | -------------------------------------------- | ------------ |
+| Machine Learning Research Intern | ISRO – National Remote Sensing Centre (NRSC) | Jul–Sep 2026 |
+| Product Management Intern        | Drishti Global                               | Jun–Jul 2026 |
+| Frontend Developer Intern        | Tendr                                        | Aug–Oct 2025 |
+
+My experience has exposed me to different sides of technology: technical implementation, research-oriented problem solving, product requirements and frontend development.
+
+I am particularly interested in bringing these perspectives together when building applied AI products.
+
+## Technical Toolkit
+
+**Languages**
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=flat-square\&logo=c\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)"/>
+\</p>
+
+**Machine Learning & AI**
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square\&logo=opencv\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Tesseract_OCR-333333?style=flat-square](https://img.shields.io/badge/Tesseract_OCR-333333?style=flat-square)"/>
+\</p>
+
+**LLMs & AI Applications**
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square\&logo=googlegemini\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square\&logo=langchain\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Mistral-FA520F?style=flat-square](https://img.shields.io/badge/Mistral-FA520F?style=flat-square)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Groq-000000?style=flat-square](https://img.shields.io/badge/Groq-000000?style=flat-square)"/>
+\</p>
+
+**Backend, Frontend & Data**
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square\&logo=supabase\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square\&logo=firebase\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)"/>
+\</p>
+
+## Achievements
+
+- 🏆 **Winner** — Research Quest, Research Nexus, MAIT.
+- 🥈 **Runner-up** — Pitch-a-Thon, Delhi Technological University.
+- ⭐ **Special Mention** — 0 to 1 Hackathon, IIIT Delhi.
+- Selected contributor — GirlScript Summer of Code (GSSoC).
+
+## Currently Exploring
+
+- Building reliable, production-oriented AI applications.
+- LLM evaluation, retrieval systems and agent workflows.
+- ML systems, model deployment and software engineering practices.
+- Forward Deployed Engineering and customer-facing product development.
+- Turning operational problems into useful software.
+
+## A Little More About Me
+
+- I enjoy taking ideas from problem discovery to working implementations.
+- I like exploring the intersection of engineering and product decisions.
+- I believe good software should be useful, understandable and maintainable.
+- I am always interested in working with people who enjoy solving difficult problems.
+
+---
+
+## Let's Build Something Meaningful
+
+I'm open to conversations and opportunities involving:
+
+- Applied AI and ML engineering.
+- AI product engineering.
+- Forward Deployed Engineering.
+- Technical collaborations and meaningful software projects.
+- Open-source contributions.
+
+**If you're building something interesting or have a problem worth solving, I'd love to hear about it.**
+
+\<p align="center">
+&#x20; \<a href="mailto\:kanishkaanarang\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s%20connect-Email%20me-A7B5A4?style=for-the-badge&logo=gmail&logoColor=171A1B"/>
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<i>"Make it work. Make it right. Make it reproducible."\</i>
+\</p>
