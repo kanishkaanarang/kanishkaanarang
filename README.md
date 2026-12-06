@@ -46,6 +46,9 @@ An AI-powered decision intelligence platform designed to analyze local civic cha
 - Developed the frontend using React and Vite.
 - Worked with Appwrite, Supabase and external news data.
 
+[Live Website](https://civiciq-gamma.vercel.app/)
+
+
 ### Studio Neeti
 **Product Engineering · Web Development**
 
@@ -57,10 +60,6 @@ A digital platform built for a photography business, combining visual storytelli
 
 [Live Website](https://studio-neeti-platform.vercel.app/)
 
-### VaidSeva
-**HealthTech · Application Development**
-
-A healthcare-focused kiosk application exploring accessible digital healthcare workflows and service delivery.
 
 ### Fake News Detection
 **NLP · Machine Learning**
