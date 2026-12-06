@@ -34,7 +34,7 @@ Exploring the integration of satellite imagery and oceanographic float data thro
 - Building encoder-decoder architectures in PyTorch.
 - Working on multimodal data representation and model evaluation.
 
-[Repository](https://github.com/kanishkaanarang/oceanembed)
+[Repository](https://github.com/kanishkaanarang/oceanembed-paper)
 
 ### CivicIQ
 **Applied AI · Decision Intelligence · Full-Stack Development**
